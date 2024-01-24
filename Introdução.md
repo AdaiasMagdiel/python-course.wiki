@@ -17,7 +17,9 @@ Python é uma linguagem de programação de alto nível, interpretada e de prop�
 <details>
   <summary><b>Python 2 vs Python 3</b></summary>
   
-  Era muito comum alguns anos atrás ficar em dúvidas sobre essa diferença de versões, pensamentos como <i>"será que eu deveria estudar o Python 2 ou só o Python 3 já resolve?"</i>, <i>"quais as diferenças entre essas versões? será que vou ter dificuldade para entender códigos entre elas?"</i> eram muito comuns na época. Atualmente basta estudar as versões mais modernas da linguagem, python 2 foi "extinto" e apenas projetos legados utilizam mas entendendo as novas versões do Python você será capaz de compreender as versões mais antigas também, sem muitos problemas.
+  Era bastante comum, alguns anos atrás, surgirem dúvidas sobre a diferença entre as versões do Python. Perguntas como "Devo estudar Python 2 ou focar apenas no Python 3?" e "Quais são as diferenças entre essas versões? Terei dificuldades ao entender códigos entre elas?" eram frequentes na época.
+
+  Atualmente, a situação é mais clara. O Python 2 foi "aposentado" e é utilizado apenas em projetos legados. Ao concentrar seus estudos nas versões mais recentes da linguagem, você estará bem alinhado com as práticas atuais. Além disso, compreendendo as novas versões do Python, você também será capaz de entender códigos mais antigos sem grandes dificuldades.
 </details>
 
 4. **Comunidade e Popularidade:** Python ganhou popularidade devido à sua sintaxe clara, legibilidade e ampla aplicabilidade em diversos domínios, como desenvolvimento web, ciência de dados, automação, inteligência artificial e mais. A comunidade Python é conhecida por ser acolhedora e ativa, contribuindo para a criação de muitas bibliotecas e frameworks.
