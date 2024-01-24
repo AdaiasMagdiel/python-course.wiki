@@ -41,7 +41,9 @@ O procedimento de instalação do Python no ambiente Windows segue o mesmo padr�
 - Certifique-se de marcar a opção **"Adicionar Python 3.8 ao PATH"** enquanto o instalador estiver aberto, garantindo a disponibilidade do comando `python` (e `py` nas instalações recentes).
 - Por fim, clique em "Install Now" e siga o processo de instalação padrão no Windows *(avançar, avançar, avançar, concluir)*.
 
-![Instalação do Python](https://verdumesleguras.sirv.com/python-course/01-Introduction/python-installation.png)
+<p align="center">
+  <img alt="Instalação do Python" src="https://verdumesleguras.sirv.com/python-course/01-Introduction/python-installation.png">
+</p>
 
 # Escolhendo um editor de texto
 
