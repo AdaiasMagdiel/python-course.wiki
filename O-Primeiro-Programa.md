@@ -26,7 +26,7 @@ Pode ser que, à primeira vista, alguns desses conceitos sejam complicados de en
 
 Aqui está o texto com algumas modificações sugeridas:
 
-# Olá, Mundo!
+## Olá, Mundo!
 
 No mundo da programação, existe uma tradição que perdura há algum tempo quando estamos prestes a escrever nosso primeiro programa, independentemente da linguagem escolhida.
 
@@ -34,7 +34,7 @@ Trata-se do "Olá, Mundo!" Essa frase é usada na criação do primeiro programa
 
 Então, vamos lá.
 
-#### Exibindo uma mensagem na tela
+### Exibindo uma mensagem na tela
 
 Em Python, para exibir uma mensagem na tela, usamos a função `print`. Traduzindo para o português, ela se chamaria "imprimir". Isso é possivelmente uma alusão aos primeiros computadores que, para exibir informações, literalmente as imprimiam.
 
